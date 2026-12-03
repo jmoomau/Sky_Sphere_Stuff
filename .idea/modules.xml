@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/SkySphere Stuff.iml" filepath="$PROJECT_DIR$/.idea/SkySphere Stuff.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/SkySphereStuff.iml" filepath="$PROJECT_DIR$/.idea/SkySphereStuff.iml" />
     </modules>
   </component>
 </project>
